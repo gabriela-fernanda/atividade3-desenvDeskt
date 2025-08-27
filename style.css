@@ -1,0 +1,21 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+#cenario {
+  width: 900px;
+  height: 600px;
+  margin: 0 auto;
+  background-image: url("https://static.vecteezy.com/ti/vetor-gratis/p1/9877673-pixel-art-sky-background-with-clouds-cloudy-blue-sky-vector-for-8bit-game-on-white-background-vetor.jpg");
+  position: relative;
+  border: 2px solid #000;
+  overflow: hidden; 
+}
+
+#personagem {
+  width: 90px;
+  position: absolute;
+  left: 50px;
+  top: 250px;
+}
